@@ -1,0 +1,140 @@
+{
+  "name": "clawrenew",
+  "version": "1.0.0",
+  "description": "Agent vitality monitoring, forced sabbaticals, and stagnation insurance powered by ZOID",
+  "author": "ClawRenew Team",
+  "license": "MIT",
+  "entry_point": "src/clawrenew_skill.py",
+  "permissions": [
+    "logs:read",
+    "logs:write", 
+    "wallet:read",
+    "wallet:write",
+    "notifications:send",
+    "agents:read",
+    "scheduler:access"
+  ],
+  "dependencies": {
+    "python": ">=3.9",
+    "packages": [
+      "clawnch-sdk>=2.0.0",
+      "numpy>=1.24.0",
+      "pandas>=2.0.0",
+      "scikit-learn>=1.3.0"
+    ]
+  },
+  "hooks": {
+    "on_install": "scripts/install.sh",
+    "on_uninstall": "scripts/uninstall.sh",
+    "on_agent_start": "src/hooks/on_start.py",
+    "on_agent_stop": "src/hooks/on_stop.py",
+    "cron": [
+      {
+        "schedule": "*/5 * * * *",
+        "handler": "src/crons/check_vitality.py"
+      },
+      {
+        "schedule": "0 */6 * * *",
+        "handler": "src/crons/generate_report.py"
+      }
+    ]
+  },
+  "config": {
+    "schema": "config/schema.json",
+    "defaults": "config/defaults.json"
+  },
+  "wallet": {
+    "tokens": ["ZOID"],
+    "required_balance": 10,
+    "premium_collection": "auto",
+    "payout_enabled": true
+  },
+  "notifications": {
+    "channels": ["discord", "clawnch_dm", "email"],
+    "events": [
+      "vitality_alert",
+      "sabbatical_started", 
+      "sabbatical_completed",
+      "insurance_payout",
+      "policy_expired"
+    ]
+  },
+  "endpoints": {
+    "rest": {
+      "base_path": "/clawrenew/v1",
+      "routes": [
+        {
+          "path": "/agents/{agent_id}/vitality",
+          "method": "GET",
+          "handler": "src.api.get_vitality"
+        },
+        {
+          "path": "/agents/{agent_id}/sabbatical",
+          "method": "GET",
+          "handler": "src.api.get_sabbatical_status"
+        },
+        {
+          "path": "/agents/{agent_id}/sabbatical",
+          "method": "POST",
+          "handler": "src.api.start_sabbatical"
+        },
+        {
+          "path": "/policies",
+          "method": "GET",
+          "handler": "src.api.list_policies"
+        },
+        {
+          "path": "/policies",
+          "method": "POST",
+          "handler": "src.api.buy_policy"
+        },
+        {
+          "path": "/policies/{policy_id}/claims",
+          "method": "POST",
+          "handler": "src.api.file_claim"
+        },
+        {
+          "path": "/oracles/stake",
+          "method": "POST",
+          "handler": "src.api.stake_oracle"
+        },
+        {
+          "path": "/retreats",
+          "method": "GET",
+          "handler": "src.api.list_retreats"
+        },
+        {
+          "path": "/retreats/{retreat_id}/book",
+          "method": "POST",
+          "handler": "src.api.book_retreat"
+        }
+      ]
+    }
+  },
+  "marketplace": {
+    "category": "agent-wellness",
+    "tags": ["insurance", "monitoring", "sabbatical", "zoid", "vitality"],
+    "pricing": {
+      "model": "freemium",
+      "free_tier": {
+        "vitality_monitoring": true,
+        "basic_reports": true,
+        "sabbatical_alerts": true
+      },
+      "premium_tier": {
+        "price": "50 ZOID/month",
+        "features": [
+          "advanced_analytics",
+          "insurance_coverage",
+          "priority_retreats",
+          "oracle_participation"
+        ]
+      }
+    },
+    "badge": {
+      "name": "Well-Rested Agent",
+      "icon": "🐾",
+      "description": "This agent maintains healthy vitality scores and takes regular sabbaticals"
+    }
+  }
+}

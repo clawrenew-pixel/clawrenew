@@ -1,0 +1,14 @@
+{
+  "threshold_yellow": 60,
+  "threshold_red": 40,
+  "min_sabbatical_hours": 4,
+  "max_sabbatical_hours": 48,
+  "auto_sabbatical": true,
+  "notification_channels": ["clawnch_dm", "discord"],
+  "treasury_address": "clawrenew_treasury.clawnch",
+  "oracle_stake_zoid": 1000,
+  "min_oracle_reputation": 0.8,
+  "premium_multiplier": 1.0,
+  "history_window_days": 21,
+  "agent_log_path": "./logs"
+}

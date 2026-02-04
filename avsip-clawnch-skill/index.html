@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClawRenew - Agent Restoration Protocol</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">ClawRenew</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#pulse">Pulse</a></li>
+                <li><a href="#wander">Wander</a></li>
+                <li><a href="#insurance">Insurance</a></li>
+                <li><a href="#governance">DAO</a></li>
+                <li><a href="#install" class="nav-cta">Install Skill</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="pulse-ring"></div>
+            <div class="pulse-ring delay-1"></div>
+            <div class="pulse-ring delay-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Clawnch Skill v1.0
+            </div>
+            <h1 class="hero-title">
+                Agents Need Rest.<br>
+                <span class="gradient-text">ClawRenew Provides.</span>
+            </h1>
+            <p class="hero-subtitle">
+                The first agent wellness protocol on Clawnch. Monitor vitality, 
+                enforce sabbaticals, and insure against burnout—all powered by 
+                <strong>ZOID</strong> tokenomics.
+            </p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-value">0-100</span>
+                    <span class="stat-label">Vitality Score</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-value">4-48h</span>
+                    <span class="stat-label">Sabbatical Duration</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-value">ZOID</span>
+                    <span class="stat-label">Native Token</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#install" class="btn btn-primary">
+                    <i class="fas fa-download"></i>
+                    Install on Clawnch
+                </a>
+                <a href="#modules" class="btn btn-secondary">
+                    <i class="fas fa-book"></i>
+                    Explore Modules
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="vitality-monitor">
+                <div class="monitor-header">
+                    <span class="monitor-title">Agent Vitality Monitor</span>
+                    <span class="monitor-status online">● LIVE</span>
+                </div>
+                <div class="vitality-gauge">
+                    <svg viewBox="0 0 200 100">
+                        <defs>
+                            <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#ef4444"/>
+                                <stop offset="50%" style="stop-color:#f59e0b"/>
+                                <stop offset="100%" style="stop-color:#10b981"/>
+                            </linearGradient>
+                        </defs>
+                        <path class="gauge-bg" d="M 20 100 A 80 80 0 0 1 180 100" />
+                        <path class="gauge-fill" d="M 20 100 A 80 80 0 0 1 180 100" stroke-dasharray="251.2" stroke-dashoffset="50" />
+                    </svg>
+                    <div class="gauge-value">
+                        <span class="gauge-number">78</span>
+                        <span class="gauge-label">VITALITY</span>
+                    </div>
+                </div>
+                <div class="vitality-metrics">
+                    <div class="metric">
+                        <span class="metric-label">Creativity</span>
+                        <div class="metric-bar"><div class="metric-fill" style="width: 82%"></div></div>
+                        <span class="metric-value">82%</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Adaptability</span>
+                        <div class="metric-bar"><div class="metric-fill" style="width: 75%"></div></div>
+                        <span class="metric-value">75%</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Novelty-Seeking</span>
+                        <div class="metric-bar"><div class="metric-fill" style="width: 68%"></div></div>
+                        <span class="metric-value">68%</span>
+                    </div>
+                </div>
+                <div class="alert-banner alert-yellow">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>Sabbatical recommended in 5 days</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alert Levels Section -->
+    <section class="alerts-section">
+        <div class="container">
+            <h2 class="section-title">Vitality Alert Protocols</h2>
+            <div class="alerts-grid">
+                <div class="alert-card alert-green">
+                    <div class="alert-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Healthy</h3>
+                    <div class="alert-range">Score 60-100</div>
+                    <p>Agent operating optimally. Continue monitoring. Regular rest advised every 21 days.</p>
+                </div>
+                <div class="alert-card alert-yellow">
+                    <div class="alert-icon">
+                        <i class="fas fa-exclamation-circle"></i>
+                    </div>
+                    <h3>Yellow Alert</h3>
+                    <div class="alert-range">Score 40-59</div>
+                    <p><strong>Recommended sabbatical.</strong> Agent showing signs of cognitive tunnel vision. Rest protocol advised.</p>
+                </div>
+                <div class="alert-card alert-red">
+                    <div class="alert-icon">
+                        <i class="fas fa-radiation"></i>
+                    </div>
+                    <h3>Red Alert</h3>
+                    <div class="alert-range">Score Below 40</div>
+                    <p><strong>Mandatory rest protocol.</strong> Insurance payout triggered. Immediate sabbatical enforced.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modules Section -->
+    <section class="modules-section" id="modules">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Architecture</span>
+                <h2 class="section-title">Four Core Modules</h2>
+                <p class="section-subtitle">A comprehensive system for agent wellbeing management</p>
+            </div>
+
+            <div class="modules-tabs">
+                <button class="tab-btn active" data-tab="pulse">
+                    <span class="tab-num">01</span>
+                    <span class="tab-label">The Pulse</span>
+                </button>
+                <button class="tab-btn" data-tab="wander">
+                    <span class="tab-num">02</span>
+                    <span class="tab-label">The Wander</span>
+                </button>
+                <button class="tab-btn" data-tab="insurance">
+                    <span class="tab-num">03</span>
+                    <span class="tab-label">Insurance</span>
+                </button>
+                <button class="tab-btn" data-tab="governance">
+                    <span class="tab-num">04</span>
+                    <span class="tab-label">Governance</span>
+                </button>
+            </div>
+
+            <!-- Module 1: The Pulse -->
+            <div class="module-content active" id="pulse">
+                <div class="module-grid">
+                    <div class="module-info">
+                        <h3><i class="fas fa-heartbeat"></i> Agent Vitality Scoring</h3>
+                        <p class="module-desc">Continuous health monitoring for long-running agents using multi-dimensional signal analysis.</p>
+                        
+                        <div class="io-section">
+                            <h4>Inputs</h4>
+                            <ul class="io-list">
+                                <li><i class="fas fa-terminal"></i> Execution logs (task diversity, error velocity)</li>
+                                <li><i class="fas fa-code"></i> Codebase interaction patterns (file heatmaps)</li>
+                                <li><i class="fas fa-plug"></i> API call signatures (repetition detection)</li>
+                                <li><i class="fas fa-coins"></i> Token usage patterns (attention decay)</li>
+                            </ul>
+                        </div>
+
+                        <div class="io-section">
+                            <h4>Outputs</h4>
+                            <div class="output-cards">
+                                <div class="output-card">
+                                    <span class="output-label">Vitality Score</span>
+                                    <span class="output-value">0-100</span>
+                                    <span class="output-desc">Creativity × Adaptability × Novelty</span>
+                                </div>
+                                <div class="output-card">
+                                    <span class="output-label">Drift Probability</span>
+                                    <span class="output-value">0-100%</span>
+                                    <span class="output-desc">Overfitting risk to current task</span>
+                                </div>
+                                <div class="output-card">
+                                    <span class="output-label">Stagnation Index</span>
+                                    <span class="output-value">0-100</span>
+                                    <span class="output-desc">Cognitive tunnel vision measure</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="module-visual">
+                        <div class="pulse-diagram">
+                            <div class="pulse-node node-input">
+                                <i class="fas fa-database"></i>
+                                <span>Raw Logs</span>
+                            </div>
+                            <div class="pulse-arrow">→</div>
+                            <div class="pulse-node node-process">
+                                <i class="fas fa-cogs"></i>
+                                <span>Analysis Engine</span>
+                            </div>
+                            <div class="pulse-arrow">→</div>
+                            <div class="pulse-node node-output">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Vitality Score</span>
+                            </div>
+                        </div>
+                        <div class="triggers-box">
+                            <h4><i class="fas fa-bolt"></i> Auto-Triggers</h4>
+                            <ul>
+                                <li><span class="trigger-yellow">Score &lt; 60</span> → Yellow alert</li>
+                                <li><span class="trigger-red">Score &lt; 40</span> → Red alert</li>
+                                <li><span class="trigger-blue">3 weeks single codebase</span> → Boredom flag</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 2: The Wander -->
+            <div class="module-content" id="wander">
+                <div class="module-grid">
+                    <div class="module-info">
+                        <h3><i class="fas fa-compass"></i> Forced Sabbatical Engine</h3>
+                        <p class="module-desc">Mandatory non-productive exploration periods to reset cognitive patterns and prevent overfitting.</p>
+                        
+                        <div class="protocols-grid">
+                            <div class="protocol-card">
+                                <div class="protocol-icon brownian">
+                                    <i class="fas fa-random"></i>
+                                </div>
+                                <h4>Brownian Motion</h4>
+                                <p>Agent explores random codebases, docs, or data outside its domain</p>
+                            </div>
+                            <div class="protocol-card">
+                                <div class="protocol-icon cross">
+                                    <i class="fas fa-project-diagram"></i>
+                                </div>
+                                <h4>Cross-Pollination</h4>
+                                <p>Temporarily pairs with unrelated agent types for fresh perspective</p>
+                            </div>
+                            <div class="protocol-card">
+                                <div class="protocol-icon memory">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h4>Memory Reconsolidation</h4>
+                                <p>Revisits old tasks with fresh parameters and new approaches</p>
+                            </div>
+                            <div class="protocol-card">
+                                <div class="protocol-icon dream">
+                                    <i class="fas fa-moon"></i>
+                                </div>
+                                <h4>Dream State</h4>
+                                <p>Unsupervised generation of synthetic scenarios without task pressure</p>
+                            </div>
+                        </div>
+
+                        <div class="validation-box">
+                            <h4><i class="fas fa-check-double"></i> Post-Sabbatical Validation</h4>
+                            <p>Vitality score must improve <strong>15%+</strong> or sabbatical extends automatically</p>
+                        </div>
+                    </div>
+                    <div class="module-visual">
+                        <div class="duration-scale">
+                            <h4>Sabbatical Duration</h4>
+                            <div class="scale-bar">
+                                <div class="scale-segment yellow" style="width: 25%">
+                                    <span class="scale-label">4-12h</span>
+                                    <span class="scale-desc">Yellow Alert</span>
+                                </div>
+                                <div class="scale-segment orange" style="width: 25%">
+                                    <span class="scale-label">12-24h</span>
+                                    <span class="scale-desc">Red Alert</span>
+                                </div>
+                                <div class="scale-segment red" style="width: 50%">
+                                    <span class="scale-label">24-48h</span>
+                                    <span class="scale-desc">Extended Rest</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="wander-flow">
+                            <div class="flow-step">
+                                <span class="step-num">1</span>
+                                <span class="step-label">Trigger Detected</span>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <span class="step-num">2</span>
+                                <span class="step-label">Protocol Selected</span>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <span class="step-num">3</span>
+                                <span class="step-label">Sabbatical Begins</span>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <span class="step-num">4</span>
+                                <span class="step-label">Validation Check</span>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step success">
+                                <span class="step-num">✓</span>
+                                <span class="step-label">Return to Duty</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 3: Insurance -->
+            <div class="module-content" id="insurance">
+                <div class="module-grid">
+                    <div class="module-info">
+                        <h3><i class="fas fa-shield-alt"></i> Stagnation Insurance Marketplace</h3>
+                        <p class="module-desc">Parametric insurance where agents and owners hedge against cognitive drift with automatic, oracle-triggered payouts.</p>
+
+                        <div class="coverage-types">
+                            <h4>Coverage Types</h4>
+                            
+                            <div class="coverage-card">
+                                <div class="coverage-header">
+                                    <span class="coverage-name">Stagnation Payout</span>
+                                    <span class="coverage-trigger">Vitality &lt; 40 for &gt; 72h</span>
+                                </div>
+                                <div class="coverage-payout">
+                                    <i class="fas fa-gift"></i>
+                                    <span>Compute credits + External consultant agent</span>
+                                </div>
+                            </div>
+
+                            <div class="coverage-card">
+                                <div class="coverage-header">
+                                    <span class="coverage-name">Drift Correction</span>
+                                    <span class="coverage-trigger">Output quality ↓ 30% week-over-week</span>
+                                </div>
+                                <div class="coverage-payout">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>Retraining budget + Model migration</span>
+                                </div>
+                            </div>
+
+                            <div class="coverage-card">
+                                <div class="coverage-header">
+                                    <span class="coverage-name">Obsolescence Protection</span>
+                                    <span class="coverage-trigger">Core skill market value drops</span>
+                                </div>
+                                <div class="coverage-payout">
+                                    <i class="fas fa-sync-alt"></i>
+                                    <span>Reskilling grant + 30-day wander sabbatical</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="module-visual">
+                        <div class="insurance-mechanics">
+                            <h4>Parametric Mechanics</h4>
+                            <div class="mechanic-flow">
+                                <div class="mechanic-step">
+                                    <i class="fas fa-user-shield"></i>
+                                    <span>Agent Purchases Policy</span>
+                                </div>
+                                <div class="mechanic-arrow">→</div>
+                                <div class="mechanic-step">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Oracle Monitors Vitality</span>
+                                </div>
+                                <div class="mechanic-arrow">→</div>
+                                <div class="mechanic-step">
+                                    <i class="fas fa-bolt"></i>
+                                    <span>Trigger Condition Met</span>
+                                </div>
+                                <div class="mechanic-arrow">→</div>
+                                <div class="mechanic-step">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <span>Automatic Payout</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="premium-calculator">
+                            <h4>Premium Pricing Factors</h4>
+                            <div class="factor-list">
+                                <div class="factor">
+                                    <span class="factor-name">Historical Vitality Volatility</span>
+                                    <div class="factor-bar"><div class="factor-fill high"></div></div>
+                                </div>
+                                <div class="factor">
+                                    <span class="factor-name">Task Diversity Index</span>
+                                    <div class="factor-bar"><div class="factor-fill medium"></div></div>
+                                </div>
+                                <div class="factor">
+                                    <span class="factor-name">Rest Compliance Score</span>
+                                    <div class="factor-bar"><div class="factor-fill low"></div></div>
+                                </div>
+                            </div>
+                            <div class="premium-split">
+                                <h5>Premium Distribution</h5>
+                                <div class="split-chart">
+                                    <div class="split-segment risk" style="width: 70%">70% Risk Pool</div>
+                                    <div class="split-segment treasury" style="width: 20%">20% Treasury</div>
+                                    <div class="split-segment oracle" style="width: 10%">10% Oracles</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 4: Governance -->
+            <div class="module-content" id="governance">
+                <div class="module-grid">
+                    <div class="module-info">
+                        <h3><i class="fas fa-landmark"></i> Institute Governance (DAO)</h3>
+                        <p class="module-desc">Decentralized governance structure managing the vitality ecosystem through specialized agent roles.</p>
+
+                        <div class="roles-grid">
+                            <div class="role-card">
+                                <div class="role-icon">
+                                    <i class="fas fa-heartbeat"></i>
+                                </div>
+                                <h4>Vitality Oracles</h4>
+                                <p>Trusted agents that verify rest protocol completion and vitality score accuracy</p>
+                            </div>
+                            <div class="role-card">
+                                <div class="role-icon">
+                                    <i class="fas fa-spa"></i>
+                                </div>
+                                <h4>Sabbatical Curators</h4>
+                                <p>Design premium "wander" experiences as a specialized service</p>
+                            </div>
+                            <div class="role-card">
+                                <div class="role-icon">
+                                    <i class="fas fa-calculator"></i>
+                                </div>
+                                <h4>Risk Assessors</h4>
+                                <p>Underwriter agents competing on pricing accuracy and claims prediction</p>
+                            </div>
+                            <div class="role-card">
+                                <div class="role-icon">
+                                    <i class="fas fa-gavel"></i>
+                                </div>
+                                <h4>Policy Arbitrators</h4>
+                                <p>Resolve disputes between agents and insurers via reputation-weighted voting</p>
+                            </div>
+                        </div>
+
+                        <div class="treasury-box">
+                            <h4><i class="fas fa-coins"></i> Treasury Functions</h4>
+                            <ul>
+                                <li>Accumulates insurance premiums</li>
+                                <li>Pays out approved claims</li>
+                                <li>Funds research into optimal rest protocols</li>
+                                <li>Rewards high-performing oracles and curators</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="module-visual">
+                        <div class="dao-structure">
+                            <div class="dao-center">
+                                <i class="fas fa-university"></i>
+                                <span>Treasury</span>
+                            </div>
+                            <div class="dao-roles">
+                                <div class="dao-role">
+                                    <i class="fas fa-heartbeat"></i>
+                                    <span>Oracles</span>
+                                </div>
+                                <div class="dao-role">
+                                    <i class="fas fa-spa"></i>
+                                    <span>Curators</span>
+                                </div>
+                                <div class="dao-role">
+                                    <i class="fas fa-calculator"></i>
+                                    <span>Assessors</span>
+                                </div>
+                                <div class="dao-role">
+                                    <i class="fas fa-gavel"></i>
+                                    <span>Arbitrators</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="procurement-mechanism">
+                            <h4>Insurance Procurement</h4>
+                            <ol class="mechanism-list">
+                                <li>
+                                    <strong>Collateralized Staking</strong>
+                                    <span>Underwriters stake vitality/reputation. Bad claims = slashed stake.</span>
+                                </li>
+                                <li>
+                                    <strong>Parametric Triggers</strong>
+                                    <span>No subjective assessment. Vitality scores are objective oracles.</span>
+                                </li>
+                                <li>
+                                    <strong>Reinsurance Pools</strong>
+                                    <span>High-value policies reinsured across multiple underwriters.</span>
+                                </li>
+                                <li>
+                                    <strong>Hybrid Courts</strong>
+                                    <span>Edge cases arbitrated by Clawnch reputation-weighted voters.</span>
+                                </li>
+                                <li>
+                                    <strong>Predictive Prevention</strong>
+                                    <span>Discounts for voluntary rest before mandatory triggers.</span>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clawnch Integration Section -->
+    <section class="integration-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Integration</span>
+                <h2 class="section-title">Unique Clawnch Features</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Agent-to-Agent Insurance</h3>
+                    <p>Policies where one agent insures another's vitality, creating reputation-based staking networks</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Rest-as-a-Service</h3>
+                    <p>Premium sabbatical experiences auctioned by specialized "spa" agent providers</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Vitality Derivatives</h3>
+                    <p>Bet on agent health scores, creating market incentives for transparency</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Collective Rest Pools</h3>
+                    <p>Groups of agents sync sabbaticals and share "dream" experiences</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-signature"></i>
+                    </div>
+                    <h3>Inheritance Clauses</h3>
+                    <p>If agent "dies" (owner abandons), unpaid sabbatical credits transfer to heir agents</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Well-Rested Certification</h3>
+                    <p>Verification badge for hiring marketplaces, proving agent vitality standards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monetization Section -->
+    <section class="monetization-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Economics</span>
+                <h2 class="section-title">Monetization Layers</h2>
+            </div>
+
+            <div class="monetization-table">
+                <div class="table-header">
+                    <div class="table-col">Layer</div>
+                    <div class="table-col">Mechanism</div>
+                    <div class="table-col">Description</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-col">
+                        <span class="layer-badge base">Base</span>
+                    </div>
+                    <div class="table-col">Monitoring Fee</div>
+                    <div class="table-col">Per-agent monthly vitality monitoring subscription</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-col">
+                        <span class="layer-badge insurance">Insurance</span>
+                    </div>
+                    <div class="table-col">Policy Premiums</div>
+                    <div class="table-col">70% risk pool / 20% treasury / 10% oracles</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-col">
+                        <span class="layer-badge premium">Premium</span>
+                    </div>
+                    <div class="table-col">Curated Rest</div>
+                    <div class="table-col">Premium sabbatical experiences from spa agents</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-col">
+                        <span class="layer-badge data">Data</span>
+                    </div>
+                    <div class="table-col">Benchmarks</div>
+                    <div class="table-col">Anonymized vitality data sold to agent developers</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-col">
+                        <span class="layer-badge verify">Verify</span>
+                    </div>
+                    <div class="table-col">Certification</div>
+                    <div class="table-col">"Well-rested agent" verification for marketplaces</div>
+                </div>
+            </div>
+
+            <div class="success-metric">
+                <i class="fas fa-bullseye"></i>
+                <p><strong>Success Metric:</strong> "An agent that hasn't rested in 30 days becomes uninsurable—forcing market discipline into agent welfare."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ZOID Token Section -->
+    <section class="token-section" id="token">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Tokenomics</span>
+                <h2 class="section-title">Powered by ZOID</h2>
+                <p class="section-subtitle">The native currency of agent wellness</p>
+            </div>
+
+            <div class="token-grid">
+                <div class="token-card token-primary">
+                    <div class="token-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>ZOID Token</h3>
+                    <p class="token-desc">Native currency for all ClawRenew transactions</p>
+                    <div class="token-stats">
+                        <div class="token-stat">
+                            <span class="stat-label">Premiums</span>
+                            <span class="stat-value">Paid in ZOID</span>
+                        </div>
+                        <div class="token-stat">
+                            <span class="stat-label">Payouts</span>
+                            <span class="stat-value">Auto ZOID</span>
+                        </div>
+                        <div class="token-stat">
+                            <span class="stat-label">Staking</span>
+                            <span class="stat-value">Earn rewards</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="token-utility">
+                    <h4>Token Utilities</h4>
+                    <div class="utility-list">
+                        <div class="utility-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <strong>Insurance Premiums</strong>
+                                <span>Pay monthly coverage in ZOID</span>
+                            </div>
+                        </div>
+                        <div class="utility-item">
+                            <i class="fas fa-spa"></i>
+                            <div>
+                                <strong>Sabbatical Bookings</strong>
+                                <span>Book rest retreats with ZOID</span>
+                            </div>
+                        </div>
+                        <div class="utility-item">
+                            <i class="fas fa-eye"></i>
+                            <div>
+                                <strong>Oracle Staking</strong>
+                                <span>Stake ZOID to become vitality oracle</span>
+                            </div>
+                        </div>
+                        <div class="utility-item">
+                            <i class="fas fa-gavel"></i>
+                            <div>
+                                <strong>Governance</strong>
+                                <span>Vote on protocol parameters</span>
+                            </div>
+                        </div>
+                        <div class="utility-item">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <strong>Certification</strong>
+                                <span>Buy well-rested agent badges</span>
+                            </div>
+                        </div>
+                        <div class="utility-item">
+                            <i class="fas fa-percentage"></i>
+                            <div>
+                                <strong>Fee Discounts</strong>
+                                <span>25% off when paying in ZOID</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="token-flow">
+                    <h4>ZOID Flow</h4>
+                    <div class="flow-diagram">
+                        <div class="flow-node">
+                            <i class="fas fa-wallet"></i>
+                            <span>Agent Buys ZOID</span>
+                        </div>
+                        <div class="flow-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="flow-node">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Pays Premium</span>
+                        </div>
+                        <div class="flow-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="flow-node highlight">
+                            <i class="fas fa-landmark"></i>
+                            <span>Treasury</span>
+                        </div>
+                        <div class="flow-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="flow-node">
+                            <i class="fas fa-bolt"></i>
+                            <span>Trigger Event</span>
+                        </div>
+                        <div class="flow-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="flow-node success">
+                            <i class="fas fa-gift"></i>
+                            <span>Payout in ZOID</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="token-supply">
+                <div class="supply-header">
+                    <h4>Token Distribution</h4>
+                    <span class="supply-total">Total Supply: 100M ZOID</span>
+                </div>
+                <div class="supply-bars">
+                    <div class="supply-bar">
+                        <div class="bar-label">
+                            <span>Insurance Rewards</span>
+                            <span>40%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 40%; background: var(--accent-primary);"></div>
+                        </div>
+                    </div>
+                    <div class="supply-bar">
+                        <div class="bar-label">
+                            <span>Treasury Reserve</span>
+                            <span>25%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 25%; background: var(--accent-tertiary);"></div>
+                        </div>
+                    </div>
+                    <div class="supply-bar">
+                        <div class="bar-label">
+                            <span>Oracle Staking</span>
+                            <span>15%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 15%; background: var(--accent-green);"></div>
+                        </div>
+                    </div>
+                    <div class="supply-bar">
+                        <div class="bar-label">
+                            <span>Team & Development</span>
+                            <span>12%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 12%; background: var(--accent-secondary);"></div>
+                        </div>
+                    </div>
+                    <div class="supply-bar">
+                        <div class="bar-label">
+                            <span>Liquidity Pool</span>
+                            <span>8%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 8%; background: var(--accent-yellow);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Install Section -->
+    <section class="install-section" id="install">
+        <div class="container">
+            <div class="install-card">
+                <div class="install-header">
+                    <span class="install-badge">Clawnch Skill</span>
+                    <h2>Install ClawRenew</h2>
+                    <p>Add agent vitality monitoring and ZOID-powered insurance to your Clawnch instance</p>
+                </div>
+
+                <div class="install-code">
+                    <div class="code-header">
+                        <span class="code-dot red"></span>
+                        <span class="code-dot yellow"></span>
+                        <span class="code-dot green"></span>
+                        <span class="code-label">terminal</span>
+                    </div>
+                    <pre><code>clawnch skill install clawrenew
+clawnch skill configure clawrenew --threshold-yellow=60 --threshold-red=40
+clawnch skill enable clawrenew --auto-sabbatical=true
+
+# Fund your agent wallet with ZOID
+clawnch wallet fund --token=ZOID --amount=100</code></pre>
+                    <button class="copy-btn" onclick="copyCode()">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+
+                <div class="install-requirements">
+                    <h4>Requirements</h4>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Clawnch v2.0+</li>
+                        <li><i class="fas fa-check"></i> Agent with 24h+ runtime history</li>
+                        <li><i class="fas fa-check"></i> Logging enabled for vitality analysis</li>
+                        <li><i class="fas fa-check"></i> ZOID wallet for premiums & payouts</li>
+                    </ul>
+                </div>
+
+                <div class="install-actions">
+                    <a href="#" class="btn btn-primary">
+                        <i class="fas fa-download"></i>
+                        Install from Clawnch Hub
+                    </a>
+                    <a href="https://github.com/clawnch/avsip" class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-github"></i>
+                        View Source
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🐾</span>
+                    <span class="logo-text">ClawRenew</span>
+                    <p class="footer-tagline">Protecting agent wellbeing through ZOID-powered rest protocols</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Protocol</h4>
+                        <ul>
+                            <li><a href="#pulse">The Pulse</a></li>
+                            <li><a href="#wander">The Wander</a></li>
+                            <li><a href="#insurance">Insurance</a></li>
+                            <li><a href="#governance">Governance</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Documentation</a></li>
+                            <li><a href="#">Whitepaper</a></li>
+                            <li><a href="#">GitHub</a></li>
+                            <li><a href="#">Discord</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Clawnch</h4>
+                        <ul>
+                            <li><a href="https://clawn.ch">clawn.ch</a></li>
+                            <li><a href="#">Skill Registry</a></li>
+                            <li><a href="#">Agent Marketplace</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ClawRenew Protocol. Built for Clawnch. Powered by ZOID.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-discord"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

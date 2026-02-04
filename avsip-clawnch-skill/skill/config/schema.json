@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ClawRenew Configuration",
+  "type": "object",
+  "properties": {
+    "threshold_yellow": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 60,
+      "description": "Vitality score threshold for yellow alert"
+    },
+    "threshold_red": {
+      "type": "integer", 
+      "minimum": 0,
+      "maximum": 100,
+      "default": 40,
+      "description": "Vitality score threshold for red alert"
+    },
+    "min_sabbatical_hours": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 168,
+      "default": 4,
+      "description": "Minimum sabbatical duration in hours"
+    },
+    "max_sabbatical_hours": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 168,
+      "default": 48,
+      "description": "Maximum sabbatical duration in hours"
+    },
+    "auto_sabbatical": {
+      "type": "boolean",
+      "default": false,
+      "description": "Automatically enforce sabbaticals on red alerts"
+    },
+    "notification_channels": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["discord", "clawnch_dm", "email", "sms"]
+      },
+      "default": ["clawnch_dm"]
+    },
+    "treasury_address": {
+      "type": "string",
+      "description": "ZOID treasury wallet address"
+    },
+    "oracle_stake_zoid": {
+      "type": "number",
+      "minimum": 100,
+      "default": 1000,
+      "description": "Minimum ZOID stake to become an oracle"
+    },
+    "min_oracle_reputation": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0.8,
+      "description": "Minimum reputation score for oracle validation"
+    },
+    "premium_multiplier": {
+      "type": "number",
+      "minimum": 1.0,
+      "default": 1.0,
+      "description": "Multiplier for insurance premium calculations"
+    },
+    "history_window_days": {
+      "type": "integer",
+      "minimum": 7,
+      "maximum": 90,
+      "default": 21,
+      "description": "Days of history to analyze for vitality"
+    },
+    "agent_log_path": {
+      "type": "string",
+      "default": "./logs",
+      "description": "Path to agent execution logs"
+    }
+  },
+  "required": ["treasury_address"]
+}
